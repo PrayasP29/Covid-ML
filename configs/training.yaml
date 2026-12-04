@@ -1,0 +1,13 @@
+# Initial configuration placeholders only; no training code is implemented.
+seed: 42
+model_name: "mobilenet_v3_large"
+num_classes: 2
+image_size: 224
+batch_size: 32
+epochs: 20
+learning_rate: 0.001
+validation_fraction: 0.15
+test_fraction: 0.15
+checkpoint_directory: "models/checkpoints"
+trained_model_directory: "models/trained"
+results_directory: "results"

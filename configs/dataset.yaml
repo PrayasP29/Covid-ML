@@ -1,0 +1,12 @@
+# Path is relative to the project root. The original extracted dataset remains
+# here and is not copied; replace this value if the dataset is stored elsewhere.
+dataset_root: "archive (2)/COVID-19_Lung_CT_Scans"
+class_names:
+  - "COVID-19"
+  - "Non-COVID-19"
+image_extensions:
+  - ".png"
+data_directories:
+  raw: "data/raw"
+  processed: "data/processed"
+  splits: "data/splits"
