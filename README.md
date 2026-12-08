@@ -18,9 +18,9 @@ The application, branded **CT Research Lab** in its interface, provides three wo
 
 | Workspace | What you can do |
 | --- | --- |
-| Image analysis | Upload a PNG/JPEG research image, run CPU inference and inspect scores for both classes. |
-| Explainability | Generate a class-specific Grad-CAM heatmap, switch the target class and adjust overlay opacity. |
-| Model performance & methodology | Explore the recorded evaluation charts, compare all three models and understand the architecture, data pipeline and limitations. |
+| Image analysis | Upload a PNG/JPEG research image, inspect both class scores and explore class-specific Grad-CAM with adjustable overlay opacity. |
+| Model performance | Explore recorded evaluation charts, compare all three models and examine computational efficiency. |
+| Methodology | Understand the architecture, preprocessing, training pipeline and research limitations. |
 
 The exported model runs directly inside Streamlit without a separate API, GPU or training dataset.
 
