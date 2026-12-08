@@ -47,7 +47,9 @@ The tests use a synthetic RGB image, not a medical image. See `APP_TEST_REPORT.m
 
 ## Streamlit Community Cloud settings
 
-The app has not been deployed. For a future deployment, select:
+**Public application:** [https://covid19-ct-classifier.streamlit.app/](https://covid19-ct-classifier.streamlit.app/).
+
+The project owner supplied this deployment URL. The recorded local validation report predates deployment; hosted inference has not been independently verified in this documentation update. To reproduce the deployment, select:
 
 - **Repository:** `PrayasP29/Covid-ML`
 - **Branch:** `main`
