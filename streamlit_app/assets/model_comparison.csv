@@ -1,0 +1,4 @@
+Model,Accuracy,Balanced Accuracy,Precision,Sensitivity,Specificity,F1 Score,Macro F1,ROC-AUC,COVID AP,Non-COVID AP,Correct Predictions,Incorrect Predictions,Total Parameters,Model State Size (MiB),Inference Latency (ms)
+Baseline CNN,97.9463,91.768,97.9895,99.7331,83.8028,98.8536,94.5026,0.9939,0.9992,0.9678,1240,26,155042,0.5914,15.7646
+Frozen MobileNetV3,92.812,93.7986,99.3314,92.5267,95.0704,95.8084,85.3003,0.9852,0.9979,0.9325,1175,91,4204594,16.1327,23.5311
+Fine-Tuned MobileNetV3,99.2891,98.3691,99.6438,99.5552,97.1831,99.5995,98.2208,0.9986,0.9998,0.9936,1257,9,4204594,16.1327,23.7534

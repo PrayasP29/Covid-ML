@@ -1,0 +1,49 @@
+{
+    "model_name": "COVID-19 CT Scan Classifier",
+    "architecture": "mobilenet_v3_large",
+    "num_classes": 2,
+    "class_mapping": {
+        "0": "Non-COVID-19",
+        "1": "COVID-19"
+    },
+    "input_size": [
+        224,
+        224
+    ],
+    "input_channels": 3,
+    "color_mode": "RGB",
+    "normalization": {
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    },
+    "test_metrics": {
+        "accuracy": 99.2891,
+        "balanced_accuracy": 98.3691,
+        "precision": 99.6438,
+        "sensitivity": 99.5552,
+        "specificity": 97.1831,
+        "f1_score": 99.5995,
+        "roc_auc": 0.9986
+    },
+    "dataset_size": 8439,
+    "test_samples": 1266,
+    "best_epoch": 10,
+    "framework": "PyTorch",
+    "pytorch_version": "2.11.0+cpu",
+    "torchvision_version": "0.26.0+cpu",
+    "intended_use": "Educational and research purposes only",
+    "limitations": [
+        "Patient-level independence is unverified",
+        "External clinical validation has not been performed",
+        "Potential shortcut learning observed during Grad-CAM analysis",
+        "Model scores are not calibrated diagnostic probabilities"
+    ]
+}

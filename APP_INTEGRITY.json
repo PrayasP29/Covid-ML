@@ -1,0 +1,65 @@
+{
+  "source_archive": "Covid-ML-Lite.zip",
+  "source_archive_file_count": 36,
+  "source_archive_notebook_count": 12,
+  "algorithm": "SHA-256",
+  "source_archive_sha256": {
+    "notebooks/00_environment_setup.ipynb": "a4ca51a833b7e6ad59bdb6c85e20e82c4ead7454be8fe6fb98c6e65f34f0e695",
+    "notebooks/01_dataset_exploration.ipynb": "543577806bce6217e8fb319c7c64ad124503af36bc337d9a43a1bbbe39220091",
+    "notebooks/02_data_preprocessing.ipynb": "515dfe3b0508d532cc0776b1197caac682d017259c21b03b4267695cc9c4076d",
+    "notebooks/03_data_augmentation.ipynb": "7f1bc274e3371b0d1b5c6caca320242b8492e9640115cc1cb6263599565260fd",
+    "notebooks/04_baseline_cnn.ipynb": "97c1bb88ffd187cf752a5ae3fb79ae6a0ffa060f0459e382bcf1f03614abdf1b",
+    "notebooks/05_transfer_learning.ipynb": "2887c9325d6e3d0f25d928ca03072c11413532a405bc8c655ada318413f8b185",
+    "notebooks/06_model_training.ipynb": "b18370fba999fc52d1c470b616d6bc489fb269c7c799a164814857e990597660",
+    "notebooks/07_model_fine_tuning.ipynb": "493133d3bc0ad1657a364a428be1e95e81ddcbef80a4e08d5305a86b340240e8",
+    "notebooks/08_model_evaluation.ipynb": "d9e54333c419b49ef72c922eb4c01bf80a03b1dec3d93c5f454024114f93ea63",
+    "notebooks/09_model_comparison.ipynb": "bd39c9b03156f72eefff5d9ad004087a6d78e2120d06ca95d5b21b6a627e7625",
+    "notebooks/10_gradcam_explainability.ipynb": "eda052bf3799b5a864ca6d739c7200bfa61205b231d077bcaef1eb1e469bae74",
+    "notebooks/11_model_export_inference.ipynb": "c3d27e220751787dac1ad5934e8f7076e9e14eb59499d7574f99f04d16717807",
+    "src/__init__.py": "7754d32838039d11ab7893f329dfcd93d5261d3e3b303291c84eb3f545a87c69",
+    "src/config.py": "33cf69f3b6ed4e3e6039fdab6b468541eb250a250e6564e237a8d2f5730b3088",
+    "src/dataset.py": "9217e48b14ae64c274b1b13b7c7cf073329a4d1ced0581dc1f8c98264b27881f",
+    "src/evaluate.py": "b54599e0053d1f41bbaadd6cd3fc692213f8306f294403886bfb8248047609a4",
+    "src/explain.py": "de076408e39ae1d1e7c19a5c678111ede3e4963f4bb2ebba7b51742b60f999c0",
+    "src/model.py": "df7b693ff88ddf34ff925280ee1cb457906ba0682cbf853a104102cd8cd2c649",
+    "src/predict.py": "f2cc1ea176dbc221fb6d665d486752498c411b6731f244b010cf62640425678f",
+    "src/preprocessing.py": "ed1724c92a104e4ce99c86621b144ae6561c353698cc5082cd54a75d5bb8cdba",
+    "src/train.py": "a44a6e9cd8407d05a0a64779d78f33260ff69b77d6e48a16a1d4de8608cb1f95",
+    "src/transforms.py": "933aeda119e7de5ece87afb4f0dc23e8706ae5eed42ad05d5d0398044ab120e0",
+    "src/utils.py": "0f70c5aeddd713f1923d903a7e8597d6e43a2ef058a68f54ab41edfa5fc1f4b0",
+    "configs/dataset.yaml": "ec5790d397806a8360deaf6e57f7fbcbd2010127bbb49c1a25da2b5e95d0eb59",
+    "configs/training.yaml": "e36031467482b6f89eb4c691ddd14f8f04d54a2e63332428b9f584ce87700296",
+    "results/confusion_matrices/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/figures/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/gradcam/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/metrics/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/predictions/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/training_curves/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trained/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trained/mobilenetv3_covid_inference.pth": "a38f87e6b8fc9f5d3d5b9ba88ee6015cc4ae95478fd0946a5398a3bfa3745d45",
+    "trained/model_config.json": "dd0e04ad4650d92c3688c48809e3cf568ae06bc3f0b5cd1da7de092b80b0ce20",
+    "README.md": "b640ac995f1aeb71bd843d3704794722b8ca76924756997e3408c6218869a77a",
+    "requirements.txt": "26ef4e67689df59b37523ef79f7efed45815744da1dbe61aa1637cdd63f91c83"
+  },
+  "current_worktree_comparison": {
+    "files_checked_against_source_archive": 36,
+    "files_matching_source_archive": 34,
+    "notebooks_matching_source_archive": 11,
+    "known_differences": [
+      {
+        "path": "notebooks/11_model_export_inference.ipynb",
+        "source_archive_sha256": "c3d27e220751787dac1ad5934e8f7076e9e14eb59499d7574f99f04d16717807",
+        "worktree_sha256": "1e391b1e7a82538a9020e7145c705553746719bd2cfb99740afe7741b1590c63",
+        "note": "Pre-existing metadata-only worktree edit; not modified during deployment preparation."
+      },
+      {
+        "path": "README.md",
+        "source_archive_sha256": "b640ac995f1aeb71bd843d3704794722b8ca76924756997e3408c6218869a77a",
+        "worktree_sha256": "571bfe9bfa52fb2d579992cbc4fb5918a3dbc7ac9f85fa557318e7afc3a2da50",
+        "note": "Updated for the completed research project and deployment."
+      }
+    ],
+    "protected_notebooks_and_model_artifacts_match_preparation_baseline": true,
+    "note": "The source archive hashes are historical snapshot values, not a claim that all current worktree files are byte-identical to that archive."
+  }
+}
